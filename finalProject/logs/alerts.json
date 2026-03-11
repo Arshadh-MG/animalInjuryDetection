@@ -1,0 +1,287 @@
+[
+  {
+    "alert_id": "593c5786-02ce-45df-95d9-80fd1db592d7",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "2e6223ee-6c7e-4de5-ba13-4cc5a226208b",
+    "timestamp": "2026-03-11 21:39:22",
+    "animal_class": "giraffe",
+    "yolo_confidence": 0.8526,
+    "injury_probability": 0.45,
+    "bounding_box": [
+      497,
+      10,
+      1406,
+      859
+    ],
+    "evidence_path": "/static/uploads/graffie_2e6223ee-6c7e-4de5-ba13-4cc5a226208b.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "1f10f6b4-fe2d-4db4-ad22-00156c69c8d1",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "69d03abb-057d-4c80-ba6c-ad0ecbe6e774",
+    "timestamp": "2026-03-11 21:40:08",
+    "animal_class": "cow",
+    "yolo_confidence": 0.453,
+    "injury_probability": 0.6,
+    "bounding_box": [
+      99,
+      3,
+      1022,
+      663
+    ],
+    "evidence_path": "/static/uploads/28317_69d03abb-057d-4c80-ba6c-ad0ecbe6e774.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "85479c6f-5b6c-4c44-8dd9-73cde554b279",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "da193bdc-1e6b-44fe-968b-d7366fd2fe38",
+    "timestamp": "2026-03-11 21:40:40",
+    "animal_class": "zebra",
+    "yolo_confidence": 0.9097,
+    "injury_probability": 0.2,
+    "bounding_box": [
+      180,
+      40,
+      617,
+      421
+    ],
+    "evidence_path": "/static/uploads/zebra_da193bdc-1e6b-44fe-968b-d7366fd2fe38.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "c651684c-c832-43a2-9c3e-a4b9caf06c7f",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "906b88f6-e93a-4ba4-9b07-4ab5a10ccc91",
+    "timestamp": "2026-03-11 21:41:15",
+    "animal_class": "bed",
+    "yolo_confidence": 0.3729,
+    "injury_probability": 0.15,
+    "bounding_box": [
+      0,
+      0,
+      1199,
+      785
+    ],
+    "evidence_path": "/static/uploads/few_906b88f6-e93a-4ba4-9b07-4ab5a10ccc91.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "d66d125b-b33c-4fd8-8283-1c5f3b61c6cf",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "f4454bfc-50ea-49d3-b0fe-b63699e8375a",
+    "timestamp": "2026-03-11 21:41:50",
+    "animal_class": "zebra",
+    "yolo_confidence": 0.9097,
+    "injury_probability": 0.2,
+    "bounding_box": [
+      180,
+      40,
+      617,
+      421
+    ],
+    "evidence_path": "/static/uploads/zebra_f4454bfc-50ea-49d3-b0fe-b63699e8375a.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "bd1cc1f7-7c0b-4bfe-b1be-3a43ce2a70a0",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "9cd2bac5-8b85-482b-9571-0dac18a8dc5b",
+    "timestamp": "2026-03-11 21:41:53",
+    "animal_class": "zebra",
+    "yolo_confidence": 0.9097,
+    "injury_probability": 0.2,
+    "bounding_box": [
+      180,
+      40,
+      617,
+      421
+    ],
+    "evidence_path": "/static/uploads/zebra_9cd2bac5-8b85-482b-9571-0dac18a8dc5b.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "cc91644a-0904-4f66-a6b3-6d8d6970f495",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "45c8e3de-bbcc-4f21-b3e6-19ca290110ad",
+    "timestamp": "2026-03-11 22:47:40",
+    "animal_class": "dog",
+    "yolo_confidence": 0.777,
+    "injury_probability": 0.0,
+    "bounding_box": [
+      135,
+      2,
+      1270,
+      716
+    ],
+    "evidence_path": "/static/uploads/maxresdefault_45c8e3de-bbcc-4f21-b3e6-19ca290110ad.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "ffe25dd6-8c41-438a-b85c-5e336b482235",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "887b5cb0-84cc-418d-baba-e451213a566a",
+    "timestamp": "2026-03-11 22:48:24",
+    "animal_class": "bear",
+    "yolo_confidence": 0.812,
+    "injury_probability": 0.15,
+    "bounding_box": [
+      118,
+      77,
+      440,
+      416
+    ],
+    "evidence_path": "/static/uploads/sddefault_887b5cb0-84cc-418d-baba-e451213a566a.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "0c5c176a-ce7b-4daf-9a7e-58470a7dabd2",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "e79245ad-5a6e-464e-b982-d987901ac2dc",
+    "timestamp": "2026-03-11 22:48:54",
+    "animal_class": "dog",
+    "yolo_confidence": 0.9223,
+    "injury_probability": 0.25,
+    "bounding_box": [
+      678,
+      86,
+      1199,
+      712
+    ],
+    "evidence_path": "/static/uploads/052219-kgo-wag-injured-dog-split-img_e79245ad-5a6e-464e-b982-d987901ac2dc.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "eadef30a-c21c-48b5-9082-3877113d36d7",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "7fb8b486-6157-446e-8c24-b4c6f147e0e1",
+    "timestamp": "2026-03-11 23:58:48",
+    "animal_class": "dog",
+    "yolo_confidence": 0.777,
+    "injury_probability": 0.0,
+    "bounding_box": [
+      135,
+      2,
+      1270,
+      716
+    ],
+    "evidence_path": "/static/uploads/maxresdefault_7fb8b486-6157-446e-8c24-b4c6f147e0e1.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "37a97d7c-188d-4bd9-90dd-591a875ff40b",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "98594d26-b373-48b6-98eb-e0d47ed96f22",
+    "timestamp": "2026-03-12 00:04:19",
+    "animal_class": "dog",
+    "yolo_confidence": 0.777,
+    "injury_probability": 0.75,
+    "bounding_box": [
+      135,
+      2,
+      1270,
+      716
+    ],
+    "evidence_path": "/static/uploads/maxresdefault_98594d26-b373-48b6-98eb-e0d47ed96f22.jpg",
+    "severity": "medium",
+    "status": "active"
+  },
+  {
+    "alert_id": "55541940-ff70-44b7-8e7d-39d0d7e327c6",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "775124c4-ae7f-4a23-8af4-89a48b5e6099",
+    "timestamp": "2026-03-12 00:04:34",
+    "animal_class": "dog",
+    "yolo_confidence": 0.777,
+    "injury_probability": 0.75,
+    "bounding_box": [
+      135,
+      2,
+      1270,
+      716
+    ],
+    "evidence_path": "/static/uploads/maxresdefault_775124c4-ae7f-4a23-8af4-89a48b5e6099.jpg",
+    "severity": "medium",
+    "status": "active"
+  },
+  {
+    "alert_id": "ecdea005-f284-4a4f-8168-018fe6346c62",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "dcdc014c-3603-4b73-a059-e32f141ceed2",
+    "timestamp": "2026-03-12 00:04:57",
+    "animal_class": "bear",
+    "yolo_confidence": 0.812,
+    "injury_probability": 0.9,
+    "bounding_box": [
+      118,
+      77,
+      440,
+      416
+    ],
+    "evidence_path": "/static/uploads/sddefault_dcdc014c-3603-4b73-a059-e32f141ceed2.jpg",
+    "severity": "critical",
+    "status": "active"
+  },
+  {
+    "alert_id": "38f397d5-4f53-4961-b3c7-4af109bda696",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "b64db4e8-b7b4-4304-ac9e-075d9bbf2b15",
+    "timestamp": "2026-03-12 00:05:11",
+    "animal_class": "zebra",
+    "yolo_confidence": 0.9097,
+    "injury_probability": 0.2,
+    "bounding_box": [
+      180,
+      40,
+      617,
+      421
+    ],
+    "evidence_path": "/static/uploads/zebra_b64db4e8-b7b4-4304-ac9e-075d9bbf2b15.jpg",
+    "severity": "low",
+    "status": "active"
+  },
+  {
+    "alert_id": "d3aaa0e3-4aa8-434a-99bf-efcc442a13b0",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "0679eed1-0e51-4db0-b8aa-dfa649f92263",
+    "timestamp": "2026-03-12 00:08:03",
+    "animal_class": "person",
+    "yolo_confidence": 0.9198,
+    "injury_probability": 0.0,
+    "bounding_box": [
+      140,
+      74,
+      837,
+      772
+    ],
+    "evidence_path": "/static/uploads/WhatsApp_Image_2026-02-02_at_11.57.06_PM_1_0679eed1-0e51-4db0-b8aa-dfa649f92263.jpeg",
+    "severity": "low",
+    "status": "active"
+  }
+]

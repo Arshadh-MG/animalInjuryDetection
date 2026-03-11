@@ -1,0 +1,27 @@
+2026-03-12 00:03:25 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 00:03:25 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 00:03:25 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 00:03:37 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 00:03:37 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 00:03:37 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 00:03:47 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 00:03:47 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 00:03:47 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 00:04:18 - WildlifeInjuryDetection - INFO - Image uploaded: maxresdefault_98594d26-b373-48b6-98eb-e0d47ed96f22.jpg
+2026-03-12 00:04:18 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\maxresdefault_98594d26-b373-48b6-98eb-e0d47ed96f22.jpg
+2026-03-12 00:04:19 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [135, 2, 1270, 716], 'confidence': 0.7769691348075867, 'class_id': 16, 'class_name': 'dog', 'raw_class_name': 'dog'}]
+2026-03-12 00:04:19 - WildlifeInjuryDetection - WARNING - Injury detected! Probability: 0.75
+2026-03-12 00:04:33 - WildlifeInjuryDetection - INFO - Image uploaded: maxresdefault_775124c4-ae7f-4a23-8af4-89a48b5e6099.jpg
+2026-03-12 00:04:33 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\maxresdefault_775124c4-ae7f-4a23-8af4-89a48b5e6099.jpg
+2026-03-12 00:04:33 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [135, 2, 1270, 716], 'confidence': 0.7769691348075867, 'class_id': 16, 'class_name': 'dog', 'raw_class_name': 'dog'}]
+2026-03-12 00:04:34 - WildlifeInjuryDetection - WARNING - Injury detected! Probability: 0.75
+2026-03-12 00:04:56 - WildlifeInjuryDetection - INFO - Image uploaded: sddefault_dcdc014c-3603-4b73-a059-e32f141ceed2.jpg
+2026-03-12 00:04:56 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\sddefault_dcdc014c-3603-4b73-a059-e32f141ceed2.jpg
+2026-03-12 00:04:57 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [118, 77, 440, 416], 'confidence': 0.8120343685150146, 'class_id': 21, 'class_name': 'bear', 'raw_class_name': 'bear'}]
+2026-03-12 00:04:57 - WildlifeInjuryDetection - WARNING - Injury detected! Probability: 0.9
+2026-03-12 00:05:11 - WildlifeInjuryDetection - INFO - Image uploaded: zebra_b64db4e8-b7b4-4304-ac9e-075d9bbf2b15.jpg
+2026-03-12 00:05:11 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\zebra_b64db4e8-b7b4-4304-ac9e-075d9bbf2b15.jpg
+2026-03-12 00:05:11 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [180, 40, 617, 421], 'confidence': 0.9096866250038147, 'class_id': 22, 'class_name': 'zebra', 'raw_class_name': 'zebra'}]
+2026-03-12 00:08:02 - WildlifeInjuryDetection - INFO - Image uploaded: WhatsApp_Image_2026-02-02_at_11.57.06_PM_1_0679eed1-0e51-4db0-b8aa-dfa649f92263.jpeg
+2026-03-12 00:08:02 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\WhatsApp_Image_2026-02-02_at_11.57.06_PM_1_0679eed1-0e51-4db0-b8aa-dfa649f92263.jpeg
+2026-03-12 00:08:02 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [140, 74, 837, 772], 'confidence': 0.9197503328323364, 'class_id': 0, 'class_name': 'person', 'raw_class_name': 'person'}]

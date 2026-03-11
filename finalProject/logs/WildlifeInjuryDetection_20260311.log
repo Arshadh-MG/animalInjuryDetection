@@ -1,0 +1,69 @@
+2026-03-11 17:49:03 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 17:49:03 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 17:49:03 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 17:49:12 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 17:49:12 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 17:49:12 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 21:33:41 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 21:33:41 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 21:33:41 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 21:33:50 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 21:33:50 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 21:33:50 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 21:39:21 - WildlifeInjuryDetection - INFO - Image uploaded: graffie_2e6223ee-6c7e-4de5-ba13-4cc5a226208b.jpg
+2026-03-11 21:39:21 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\graffie_2e6223ee-6c7e-4de5-ba13-4cc5a226208b.jpg
+2026-03-11 21:39:22 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [497, 10, 1406, 859], 'confidence': 0.8525618314743042, 'class_id': 23, 'class_name': 'giraffe', 'raw_class_name': 'giraffe'}]
+2026-03-11 21:40:08 - WildlifeInjuryDetection - INFO - Image uploaded: 28317_69d03abb-057d-4c80-ba6c-ad0ecbe6e774.jpg
+2026-03-11 21:40:08 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\28317_69d03abb-057d-4c80-ba6c-ad0ecbe6e774.jpg
+2026-03-11 21:40:08 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [99, 3, 1022, 663], 'confidence': 0.45301729440689087, 'class_id': 19, 'class_name': 'cow', 'raw_class_name': 'cow'}]
+2026-03-11 21:40:40 - WildlifeInjuryDetection - INFO - Image uploaded: zebra_da193bdc-1e6b-44fe-968b-d7366fd2fe38.jpg
+2026-03-11 21:40:40 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\zebra_da193bdc-1e6b-44fe-968b-d7366fd2fe38.jpg
+2026-03-11 21:40:40 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [180, 40, 617, 421], 'confidence': 0.9096866250038147, 'class_id': 22, 'class_name': 'zebra', 'raw_class_name': 'zebra'}]
+2026-03-11 21:41:15 - WildlifeInjuryDetection - INFO - Image uploaded: few_906b88f6-e93a-4ba4-9b07-4ab5a10ccc91.jpg
+2026-03-11 21:41:15 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\few_906b88f6-e93a-4ba4-9b07-4ab5a10ccc91.jpg
+2026-03-11 21:41:15 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [0, 0, 1199, 785], 'confidence': 0.3729223608970642, 'class_id': 59, 'class_name': 'bed', 'raw_class_name': 'bed'}, {'bbox': [2, 351, 1113, 787], 'confidence': 0.30222442746162415, 'class_id': 59, 'class_name': 'bed', 'raw_class_name': 'bed'}]
+2026-03-11 21:41:50 - WildlifeInjuryDetection - INFO - Image uploaded: zebra_f4454bfc-50ea-49d3-b0fe-b63699e8375a.jpg
+2026-03-11 21:41:50 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\zebra_f4454bfc-50ea-49d3-b0fe-b63699e8375a.jpg
+2026-03-11 21:41:50 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [180, 40, 617, 421], 'confidence': 0.9096866250038147, 'class_id': 22, 'class_name': 'zebra', 'raw_class_name': 'zebra'}]
+2026-03-11 21:41:52 - WildlifeInjuryDetection - INFO - Image uploaded: zebra_9cd2bac5-8b85-482b-9571-0dac18a8dc5b.jpg
+2026-03-11 21:41:52 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\zebra_9cd2bac5-8b85-482b-9571-0dac18a8dc5b.jpg
+2026-03-11 21:41:53 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [180, 40, 617, 421], 'confidence': 0.9096866250038147, 'class_id': 22, 'class_name': 'zebra', 'raw_class_name': 'zebra'}]
+2026-03-11 22:14:12 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:14:12 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:14:12 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:14:16 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:14:16 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:14:16 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:32:05 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:32:05 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:32:05 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:32:09 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:32:09 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:32:09 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:42:17 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:42:17 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:42:17 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:43:23 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:43:23 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:43:23 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:43:27 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:43:27 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:43:27 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:47:40 - WildlifeInjuryDetection - INFO - Image uploaded: maxresdefault_45c8e3de-bbcc-4f21-b3e6-19ca290110ad.jpg
+2026-03-11 22:47:40 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\maxresdefault_45c8e3de-bbcc-4f21-b3e6-19ca290110ad.jpg
+2026-03-11 22:47:40 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [135, 2, 1270, 716], 'confidence': 0.7769691348075867, 'class_id': 16, 'class_name': 'dog', 'raw_class_name': 'dog'}]
+2026-03-11 22:48:24 - WildlifeInjuryDetection - INFO - Image uploaded: sddefault_887b5cb0-84cc-418d-baba-e451213a566a.jpg
+2026-03-11 22:48:24 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\sddefault_887b5cb0-84cc-418d-baba-e451213a566a.jpg
+2026-03-11 22:48:24 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [118, 77, 440, 416], 'confidence': 0.8120343685150146, 'class_id': 21, 'class_name': 'bear', 'raw_class_name': 'bear'}]
+2026-03-11 22:48:54 - WildlifeInjuryDetection - INFO - Image uploaded: 052219-kgo-wag-injured-dog-split-img_e79245ad-5a6e-464e-b982-d987901ac2dc.jpg
+2026-03-11 22:48:54 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\052219-kgo-wag-injured-dog-split-img_e79245ad-5a6e-464e-b982-d987901ac2dc.jpg
+2026-03-11 22:48:54 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [678, 86, 1199, 712], 'confidence': 0.9222533702850342, 'class_id': 16, 'class_name': 'dog', 'raw_class_name': 'dog'}, {'bbox': [0, 44, 502, 710], 'confidence': 0.7581976056098938, 'class_id': 16, 'class_name': 'dog', 'raw_class_name': 'dog'}]
+2026-03-11 22:50:42 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:50:42 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:50:42 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 22:50:45 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-11 22:50:45 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-11 22:50:45 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-11 23:58:47 - WildlifeInjuryDetection - INFO - Image uploaded: maxresdefault_7fb8b486-6157-446e-8c24-b4c6f147e0e1.jpg
+2026-03-11 23:58:47 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\maxresdefault_7fb8b486-6157-446e-8c24-b4c6f147e0e1.jpg
+2026-03-11 23:58:48 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [135, 2, 1270, 716], 'confidence': 0.7769691348075867, 'class_id': 16, 'class_name': 'dog', 'raw_class_name': 'dog'}]

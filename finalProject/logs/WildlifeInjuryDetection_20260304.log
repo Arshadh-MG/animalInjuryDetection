@@ -1,0 +1,45 @@
+2026-03-04 00:31:17 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:31:17 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:31:17 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:31:18 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:31:18 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:31:18 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:31:32 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:31:32 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:31:32 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:31:32 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:31:32 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:31:32 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:31:47 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:31:47 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:31:47 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:32:00 - WildlifeInjuryDetection - ERROR - Failed to initialize YOLOv8 detector: [Errno 22] Invalid argument
+2026-03-04 00:32:00 - WildlifeInjuryDetection - ERROR - Failed to initialize SlowFast analyzer: [Errno 22] Invalid argument
+2026-03-04 00:32:00 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:32:16 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:32:16 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:32:16 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:32:18 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:32:18 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:32:18 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:32:29 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:32:29 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:32:29 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:32:30 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:32:30 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:32:30 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-04 00:33:59 - WildlifeInjuryDetection - INFO - Image uploaded: zebra_56e8dfa7-b6d7-4a4d-9fb1-63efe4fd7744.jpg
+2026-03-04 00:33:59 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\finalProject\static\uploads\zebra_56e8dfa7-b6d7-4a4d-9fb1-63efe4fd7744.jpg
+2026-03-04 00:33:59 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [179, 40, 632, 418], 'confidence': 0.9171691536903381, 'class_id': 0, 'class_name': '1'}]
+2026-03-04 00:34:25 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:34:25 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 00:34:51 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-04 00:34:51 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-04 01:22:34 - WildlifeInjuryDetection - INFO - Video uploaded: 4057316-uhd_2160_4096_25fps_d105f9d5-a52b-4baf-8796-0d810dbca5d0.mp4
+2026-03-04 01:25:40 - WildlifeInjuryDetection - INFO - Video uploaded: 5729487-uhd_2160_3840_24fps_ad39cb08-43e3-4868-a3be-746f852199d5.mp4
+2026-03-04 01:40:04 - WildlifeInjuryDetection - INFO - Image uploaded: few_9fe12359-58a8-4f3e-9aa8-79cb313fc26a.jpg
+2026-03-04 01:40:04 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\finalProject\static\uploads\few_9fe12359-58a8-4f3e-9aa8-79cb313fc26a.jpg
+2026-03-04 01:40:05 - WildlifeInjuryDetection - INFO - YOLOv8 detections: []
+2026-03-04 01:40:34 - WildlifeInjuryDetection - INFO - Image uploaded: a-majestic-lion-rests-on-a-rock-under-dramatic-clouds-showcasing-its-powerful-presence-photo_2106a5ea-591b-4bf0-ac62-affe698dbf24.jpg
+2026-03-04 01:40:34 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\finalProject\static\uploads\a-majestic-lion-rests-on-a-rock-under-dramatic-clouds-showcasing-its-powerful-presence-photo_2106a5ea-591b-4bf0-ac62-affe698dbf24.jpg
+2026-03-04 01:40:34 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [215, 39, 430, 304], 'confidence': 0.9330641627311707, 'class_id': 0, 'class_name': '1'}]

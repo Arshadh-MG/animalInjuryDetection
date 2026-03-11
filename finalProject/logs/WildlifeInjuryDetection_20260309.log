@@ -1,0 +1,18 @@
+2026-03-09 17:41:06 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-09 17:41:06 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-09 17:41:06 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-09 17:41:21 - WildlifeInjuryDetection - ERROR - Failed to initialize YOLOv8 detector: [Errno 22] Invalid argument
+2026-03-09 17:41:21 - WildlifeInjuryDetection - ERROR - Failed to initialize SlowFast analyzer: [Errno 22] Invalid argument
+2026-03-09 17:41:21 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-09 17:41:54 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-09 17:41:54 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-09 17:41:54 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-09 17:42:02 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-09 17:42:02 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-09 17:42:02 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-09 17:43:43 - WildlifeInjuryDetection - INFO - Image uploaded: zebra_ea4ad567-0d44-4044-aefb-7f1762a41643.jpg
+2026-03-09 17:43:43 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\zebra_ea4ad567-0d44-4044-aefb-7f1762a41643.jpg
+2026-03-09 17:43:44 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [180, 40, 617, 421], 'confidence': 0.9096866250038147, 'class_id': 22, 'class_name': 'zebra', 'raw_class_name': 'zebra'}]
+2026-03-09 17:44:04 - WildlifeInjuryDetection - INFO - Image uploaded: zebra_05538eb6-146b-467c-85e8-bab8fedb8fee.jpg
+2026-03-09 17:44:04 - WildlifeInjuryDetection - INFO - Processing image: C:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\zebra_05538eb6-146b-467c-85e8-bab8fedb8fee.jpg
+2026-03-09 17:44:04 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [180, 40, 617, 421], 'confidence': 0.9096866250038147, 'class_id': 22, 'class_name': 'zebra', 'raw_class_name': 'zebra'}]

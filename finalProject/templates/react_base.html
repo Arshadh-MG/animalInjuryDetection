@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Wildlife Injury Detection System{% endblock %}</title>
+
+    <!-- Fonts (match React landing page typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- React build output (Vite) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='react/assets/app.css') }}" />
+
+    <!-- Leaflet (used by the Image Upload results map) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  </head>
+  <body>
+    {% if error is defined %}
+      <script>
+        window.__FLASK_ERROR__ = {{ error|tojson }};
+      </script>
+    {% else %}
+      <script>
+        window.__FLASK_ERROR__ = null;
+      </script>
+    {% endif %}
+
+    <noscript>This app requires JavaScript to run.</noscript>
+    <div id="root"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="{{ url_for('static', filename='js/result_map.js') }}"></script>
+
+    <script type="module" src="{{ url_for('static', filename='react/assets/app.js') }}"></script>
+  </body>
+</html>
+
