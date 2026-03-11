@@ -22,6 +22,21 @@ export async function getAlerts() {
   return ok(http.get("/api/alerts"));
 }
 
+export async function deleteAlert(alertId) {
+  if (!alertId) throw new Error("Missing alert id");
+  return ok(http.delete(`/api/alerts/${alertId}`));
+}
+
+export async function recoverAlert(alertId) {
+  if (!alertId) throw new Error("Missing alert id");
+  return ok(http.post(`/api/alerts/${alertId}/recover`));
+}
+
+export async function unrecoverAlert(alertId) {
+  if (!alertId) throw new Error("Missing alert id");
+  return ok(http.post(`/api/alerts/${alertId}/unrecover`));
+}
+
 export async function uploadImage(file) {
   const formData = new FormData();
   formData.append("file", file);

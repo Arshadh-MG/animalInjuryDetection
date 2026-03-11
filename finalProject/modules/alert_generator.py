@@ -206,6 +206,57 @@ class AlertGenerator:
                 self._save_alerts()
                 return True
         return False
+
+    def mark_alert_recovered(self, alert_id):
+        """Mark an alert as recovered (treated as safe/closed)."""
+        for alert in self.alerts:
+            if alert.get('alert_id') == alert_id:
+                alert['status'] = 'recovered'
+                alert['recovered_at'] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+                # keep stats in sync
+                self.stats['total_alerts'] = len(self.alerts)
+                self._save_alerts()
+                return True
+        return False
+
+    def mark_alert_unrecovered(self, alert_id):
+        """Revert a recovered alert back to active."""
+        for alert in self.alerts:
+            if alert.get('alert_id') == alert_id:
+                alert['status'] = 'active'
+                alert.pop('recovered_at', None)
+                self._save_alerts()
+                return True
+        return False
+
+    def delete_alert(self, alert_id):
+        """Delete an alert permanently by its ID.
+
+        Returns True if an alert was removed, otherwise False.
+        """
+        before = len(self.alerts)
+        self.alerts = [a for a in self.alerts if a.get('alert_id') != alert_id]
+
+        # When nothing changed, bail out early
+        if len(self.alerts) == before:
+            return False
+
+        # Recalculate stats to keep counts accurate after deletion
+        self.stats = {
+            'total_alerts': len(self.alerts),
+            'alerts_by_type': {},
+            'alerts_by_mode': {}
+        }
+        for alert in self.alerts:
+            a_type = alert.get('alert_type')
+            mode = alert.get('input_mode')
+            if a_type:
+                self.stats['alerts_by_type'][a_type] = self.stats['alerts_by_type'].get(a_type, 0) + 1
+            if mode:
+                self.stats['alerts_by_mode'][mode] = self.stats['alerts_by_mode'].get(mode, 0) + 1
+
+        self._save_alerts()
+        return True
     
     def clear_alerts(self):
         """Clear all alerts"""

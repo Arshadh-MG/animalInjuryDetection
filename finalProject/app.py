@@ -596,6 +596,39 @@ def api_alerts():
     return jsonify(alerts_list)
 
 
+@app.route('/api/alerts/<alert_id>', methods=['DELETE'])
+def api_delete_alert(alert_id):
+    """Delete a specific alert by ID"""
+    deleted = alert_generator.delete_alert(alert_id)
+    if deleted:
+        logger.info(f"Alert deleted: {alert_id}")
+        return jsonify({'status': 'deleted', 'alert_id': alert_id})
+    return jsonify({'error': 'Alert not found', 'alert_id': alert_id}), 404
+
+
+@app.route('/api/alerts/<alert_id>/recover', methods=['POST', 'PATCH'])
+def api_recover_alert(alert_id):
+    """Mark an alert as recovered"""
+    updated = alert_generator.mark_alert_recovered(alert_id)
+    if updated:
+        logger.info(f"Alert recovered: {alert_id}")
+        return jsonify({'status': 'recovered', 'alert_id': alert_id})
+    # For idempotency: return 200 even if already deleted/missing to avoid UI errors
+    logger.warning(f"Alert recover request but not found: {alert_id}")
+    return jsonify({'status': 'not_found', 'alert_id': alert_id}), 200
+
+
+@app.route('/api/alerts/<alert_id>/unrecover', methods=['POST', 'PATCH'])
+def api_unrecover_alert(alert_id):
+    """Revert recovered alert to active"""
+    updated = alert_generator.mark_alert_unrecovered(alert_id)
+    if updated:
+        logger.info(f"Alert un-recovered: {alert_id}")
+        return jsonify({'status': 'active', 'alert_id': alert_id})
+    logger.warning(f"Alert unrecover request but not found: {alert_id}")
+    return jsonify({'status': 'not_found', 'alert_id': alert_id}), 200
+
+
 @app.route('/system-status')
 def system_status():
     """Get system status"""
